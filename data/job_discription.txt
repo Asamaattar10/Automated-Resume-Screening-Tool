@@ -1,0 +1,12 @@
+We are hiring a Python AI Developer.
+
+Required Skills:
+Python
+Machine Learning
+SQL
+Scikit-learn
+NLP
+TensorFlow
+
+Experience:
+2+ years preferred
